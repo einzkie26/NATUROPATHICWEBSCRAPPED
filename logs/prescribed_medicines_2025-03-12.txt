@@ -1,0 +1,9 @@
+Prescription Record - 2025-03-12 13:34:49
+Appointment ID: 12 | Prescribed By: User ID 2
+------------------------------------------------------
+Medicine: Losartan | Dosage: 50mg | Quantity: 10
+Instructions: take whole week 3 times a day
+------------------------------------------------------
+Medicine: Cetirizine | Dosage: 10mg | Quantity: 5
+Instructions: take 1 times each day
+------------------------------------------------------

@@ -1,0 +1,9 @@
+Prescription Record - 2025-03-15 09:34:33
+Appointment ID: 16 | Prescribed By: User ID 2
+------------------------------------------------------
+Medicine: Ibuprofen | Dosage: 200mg | Quantity: 1
+Instructions: take 3 times a day
+------------------------------------------------------
+Medicine: Losartan | Dosage: 50mg | Quantity: 1
+Instructions: take every lunch
+------------------------------------------------------

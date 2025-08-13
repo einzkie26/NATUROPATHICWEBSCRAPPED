@@ -1,0 +1,6 @@
+Prescription Record - 2025-03-14 21:57:35
+Appointment ID: 15 | Prescribed By: User ID 2
+------------------------------------------------------
+Medicine: Cetirizine | Dosage: 10mg | Quantity: 5
+Instructions: take 3 times
+------------------------------------------------------

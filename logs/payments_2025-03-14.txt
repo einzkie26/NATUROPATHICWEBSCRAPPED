@@ -1,0 +1,12 @@
+Payment Record - 2025-03-14 21:35:01
+Appointment ID: 15 | Processed By: User ID 2
+------------------------------------------------------
+Amount: PHP 6450 | Payment Method: Cash
+Receipt No: TXN-20250314-30645
+------------------------------------------------------
+Payment Record - 2025-03-14 23:32:54
+Appointment ID: 15 | Processed By: User ID 2
+------------------------------------------------------
+Amount: PHP 8800 | Payment Method: Cash
+Receipt No: TXN-20250314-88284
+------------------------------------------------------

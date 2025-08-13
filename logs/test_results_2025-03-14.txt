@@ -1,0 +1,20 @@
+Test Results Record - 2025-03-14 21:27:13
+Appointment ID: 15 | Logged By: User ID 2
+------------------------------------------------------
+Test: Lung Function Analysis | Remarks: Mild (High)
+------------------------------------------------------
+Test Results Record - 2025-03-14 21:34:50
+Appointment ID: 15 | Logged By: User ID 2
+------------------------------------------------------
+Test: Gastrointestinal Function Analysis | Remarks: Normal
+------------------------------------------------------
+Test Results Record - 2025-03-14 23:31:19
+Appointment ID: 15 | Logged By: User ID 2
+------------------------------------------------------
+Test: Liver Function Analysis | Remarks: Normal
+------------------------------------------------------
+Test Results Record - 2025-03-14 23:32:03
+Appointment ID: 15 | Logged By: User ID 2
+------------------------------------------------------
+Test: Kidney Function Analysis | Remarks: Severe (Low)
+------------------------------------------------------
